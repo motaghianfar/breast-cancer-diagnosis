@@ -1,0 +1,24 @@
+{
+  "feature_names": [
+    "Clump_Thickness",
+    "Uniformity_Cell_Size",
+    "Uniformity_Cell_Shape",
+    "Marginal_Adhesion",
+    "Single_Epithelial_Size",
+    "Bare_Nuclei",
+    "Bland_Chromatin",
+    "Normal_Nucleoli",
+    "Mitoses"
+  ],
+  "feature_descriptions": {
+    "Clump_Thickness": "Clump thickness (1-10)",
+    "Uniformity_Cell_Size": "Uniformity of cell size (1-10)",
+    "Uniformity_Cell_Shape": "Uniformity of cell shape (1-10)",
+    "Marginal_Adhesion": "Marginal adhesion (1-10)",
+    "Single_Epithelial_Size": "Single epithelial cell size (1-10)",
+    "Bare_Nuclei": "Bare nuclei (1-10)",
+    "Bland_Chromatin": "Bland chromatin (1-10)",
+    "Normal_Nucleoli": "Normal nucleoli (1-10)",
+    "Mitoses": "Mitoses (1-10)"
+  }
+}
